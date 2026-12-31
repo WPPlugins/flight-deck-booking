@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flight-deck-booking/booking",
+	"version": "1.0.1",
+	"title": "Flight Deck Booking",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Your Flight Deck booking form, or a button that opens it.",
+	"keywords": [ "tasting", "reservation", "booking" ],
+	"textdomain": "flight-deck-booking",
+	"attributes": {
+		"type": { "type": "string", "enum": [ "form", "button" ], "default": "form" },
+		"experience": { "type": "string", "default": "" },
+		"text": { "type": "string", "default": "" },
+		"lang": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "flight-deck-booking-editor"
+}
